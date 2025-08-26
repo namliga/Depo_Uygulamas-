@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B97F6F69-97AA-49D4-9EA5-59636A8B3CC2}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Depo_Uygulaması</RootNamespace>
+    <AssemblyName>Depo_Uygulaması</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\canak\Desktop\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>2</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>7DBC59680B20602E08E16B65258675509E2CB269</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>Depo_Uygulaması_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WebForms, Version=11.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\ReportViewerWebForms.11.0.0.0\lib\Microsoft.ReportViewer.WebForms.DLL</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1404.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BaglantiSinif.cs" />
+    <Compile Include="Depo Yönetimi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Depo Yönetimi.Designer.cs">
+      <DependentUpon>Depo Yönetimi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet6.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet7.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet7.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DepoUygulamasiVeriTabaniDataSet8.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet8.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Finansal_islemler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Finansal_islemler.Designer.cs">
+      <DependentUpon>Finansal_islemler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmFitreliRaporlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmFitreliRaporlar.Designer.cs">
+      <DependentUpon>FrmFitreliRaporlar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmRaporlar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmRaporlar.Designer.cs">
+      <DependentUpon>FrmRaporlar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Grafikler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Grafikler.Designer.cs">
+      <DependentUpon>Frm_Grafikler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_istatislikler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_istatislikler.Designer.cs">
+      <DependentUpon>Frm_istatislikler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SqlServerTypes\Loader.cs" />
+    <Compile Include="Ürün_Ara.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ürün_Ara.Designer.cs">
+      <DependentUpon>Ürün_Ara.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Depo Yönetimi.resx">
+      <DependentUpon>Depo Yönetimi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Finansal_islemler.resx">
+      <DependentUpon>Finansal_islemler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmFitreliRaporlar.resx">
+      <DependentUpon>FrmFitreliRaporlar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmRaporlar.resx">
+      <DependentUpon>FrmRaporlar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Grafikler.resx">
+      <DependentUpon>Frm_Grafikler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_istatislikler.resx">
+      <DependentUpon>Frm_istatislikler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Report1.rdlc" />
+    <EmbeddedResource Include="ReportFitreli.rdlc" />
+    <EmbeddedResource Include="Ürün_Ara.resx">
+      <DependentUpon>Ürün_Ara.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="DepoUygulamasiVeriTabaniDataSet.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet1.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet1.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet2.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet2.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet3.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet3.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet4.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet4.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet5.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet5.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet6.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet6.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet7.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet7.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet7.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet7.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet7.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet8.xsc">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet8.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DepoUygulamasiVeriTabaniDataSet8.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DepoUygulamasiVeriTabaniDataSet8.xss">
+      <DependentUpon>DepoUygulamasiVeriTabaniDataSet8.xsd</DependentUpon>
+    </None>
+    <None Include="Depo_Uygulaması_TemporaryKey.pfx" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="DepoUygulamasiVeriTabani.mdf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="DepoUygulamasiVeriTabani_log.ldf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <DependentUpon>DepoUygulamasiVeriTabani.mdf</DependentUpon>
+    </Content>
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.8">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.8 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
